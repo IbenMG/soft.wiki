@@ -1,0 +1,1 @@
+## Resultados de Inspección en SonarQube
