@@ -1,7 +1,7 @@
 # Wiki Proyecto Grupo 9
 
 ## Hito 5
-- [Inspección de Código con SonarQube](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/wiki/Alphas-prioritarios-y-medidas-concretas-y-operacionales-a-implementar)
+- [Inspección de Código con SonarQube](https://github.com/IbenMG/soft/wiki/Inspecci%C3%B3n-de-C%C3%B3digo-con-SonarQube)
 
 - [Mejoramiento de HU](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/wiki/Autoevaluación-SEMAT)
 
