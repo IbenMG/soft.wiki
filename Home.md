@@ -7,4 +7,4 @@
 
 - [Pruebas de Carga con Apache JMeter](https://github.com/IbenMG/soft/wiki/Pruebas-de-Carga-con-Apache-JMeter)
 
-- [Re-estimar las HU (Historias de Usuario)](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Criterios-de-éxito)
+- [Re-estimar las HU (Historias de Usuario)](https://github.com/IbenMG/soft/wiki/Re%E2%80%90estimar-las-HU-(Historias-de-Usuario))
