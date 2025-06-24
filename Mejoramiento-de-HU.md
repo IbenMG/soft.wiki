@@ -44,32 +44,17 @@ def modificar_fuente(nombre, nuevo_nombre=None, nuevo_link=None, nuevas_etiqueta
         )
 
 
--Suban la nueva versión del código.
-
--Re-inspeccionen ese código y guárdenlo también en la carpeta inspections/.
-## 🔐 Issue de Seguridad: Clave secreta de Django expuesta
-
-📄 **Archivo afectado**: `/buscador_fuentes/settings.py`  
-🔐 **Tipo de issue**: `Security`  
-🛑 **Problema**: Clave secreta `SECRET_KEY` escrita directamente en el código
-
----
-
-### 🧾 Descripción
-
-Se detectó la siguiente línea en el archivo de configuración de Django:
-
 ```python
-# ❌ Código inseguro
+# Código inseguro
 SECRET_KEY = 'django-insecure-4(g6tlk%e@o3c6qm^+i8iq*b&7rf0&2dwcv7opr+7=%!yo3$ax'
 
-### ✅ Solución aplicada
+### Solución aplicada
 Se migró la clave secreta a una **variable de entorno**, eliminándola del código fuente.
 
 Para ello se utilizó la librería [`python-decouple`](https://pypi.org/project/python-decouple/), que permite gestionar configuraciones sensibles de forma segura.
 
 ```python
-# ✅ Código corregido en settings.py
+# Código corregido en settings.py
 from decouple import config
 
 SECRET_KEY = config('SECRET_KEY')
