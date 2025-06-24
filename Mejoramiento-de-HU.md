@@ -1,34 +1,9 @@
 ## Mejoramiento de HU
 
--Corrijan los errores que SonarQube encontró.
-## ✨ Refactor: Reducción de Complejidad Cognitiva en `modificar_fuente`
 
-Durante el análisis con **SonarCloud**, se detectó un problema de alta **complejidad cognitiva** en la función:
+Durante el análisis con **SonarQube**, se detectó un problema de alta **complejidad cognitiva** en la función, La complejidad cognitiva mide qué tan difícil resulta para una persona comprender el flujo de una función. En este caso, el análisis detectó que había demasiados niveles de condicionales (if, for, etc.), una lógica fuertemente entrelazada que dificultaba el mantenimiento, y se superó el umbral permitido por SonarQube. Como solución, se aplicó una refactorización de la función, enfocándose en separar responsabilidades, reducir condicionales anidados y mejorar la legibilidad general del código.
 
-📄 `entrega_hito_N4/buscador_fuentes/services/gestor_fuentes.py`
 
-> 🧠 *"Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed."*
-
----
-
-### 📌 ¿Qué es la complejidad cognitiva?
-
-La complejidad cognitiva mide cuán difícil es para una persona entender el flujo de una función.  
-El análisis encontró:
-
-- ❌ Demasiados niveles de condicionales (`if`, `for`, etc.)
-- ❌ Lógica entrelazada que dificulta el mantenimiento
-- ⚠️ Superó el umbral permitido por SonarCloud (15)
-
----
-
-### ✅ Solución aplicada
-
-La función fue **refactorizada** para:
-
-- Separar responsabilidades
-- Reducir condicionales anidados
-- Mejorar la legibilidad
 
 #### 🛠 Código refactorizado:
 
