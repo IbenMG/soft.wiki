@@ -3,6 +3,8 @@
 
 Durante el análisis con **SonarQube**, se detectó un problema de alta **complejidad cognitiva** en la función, La complejidad cognitiva mide qué tan difícil resulta para una persona comprender el flujo de una función. En este caso, el análisis detectó que había demasiados niveles de condicionales (if, for, etc.), una lógica fuertemente entrelazada que dificultaba el mantenimiento, y se superó el umbral permitido por SonarQube. Como solución, se aplicó una refactorización de la función, enfocándose en separar responsabilidades, reducir condicionales anidados y mejorar la legibilidad general del código.
 
+Además, Se identificó una mala práctica de seguridad en el código fuente, donde la clave secreta del proyecto (`SECRET_KEY`) estaba escrita directamente en el archivo. Para mitigar este riesgo, se implementó una mejora migrando dicha clave a una **variable de entorno**, evitando así su exposición en el repositorio. Esta gestión segura se realizó utilizando la librería `python-decouple`, que permite acceder a configuraciones externas sin comprometer la seguridad del código. Gracias a este cambio, el proyecto ahora cumple con buenas prácticas de protección de datos sensibles.
+
 
 
 #### 🛠 Código refactorizado:
